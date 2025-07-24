@@ -1,0 +1,1 @@
+This wiki contains details about the project architecture. Information here is only provided in case it's of interest and is not relevant for deploying the project.
