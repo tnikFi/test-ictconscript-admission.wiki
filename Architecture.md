@@ -1,0 +1,1 @@
+The solution architecture is based on the [Clean Architecture](https://github.com/jasontaylordev/CleanArchitecture) structure and uses Command Query Responsibility Segregation (CQRS) to keep business logic separate from the API layer.
